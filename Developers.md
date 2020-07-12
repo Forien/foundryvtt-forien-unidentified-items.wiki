@@ -158,3 +158,23 @@ Hooks.on('forien-unidentified-items:onIdentifyItem', (item, data) => {
   }
 });
 ```
+
+## Item Sheet Hooks
+
+### Hooks.call `forien-unidentified-items:getItemPermissions`
+* `item` – `Item` – an Item Entity instance of opened ItemSheet
+* `permission` – `Object` – object containing permissions. All permission default to `game.user.isGM`
+
+```js
+let permissions = {
+  canIdentify: game.user.isGM,
+  canPeek: game.user.isGM,
+  canMystify: game.user.isGM
+}
+```
+#### `canIdentify`
+If `true`, user can see and press `Identify` Header Button. 
+#### `canPeek`
+If `true`, user can see and press `Peek` Header Button to open Original Item sheet. 
+#### `canMystify`
+If `true`, user can see and press `Mystify` Header Button. 
