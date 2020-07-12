@@ -120,3 +120,41 @@ Hooks.on('forien-unidentified-items:onInitializeItemProperties', (properties) =>
 Not defined paths will be kept (so in above example, `equipment.armor.type` will remain `true`)
 
 _Important note:_ if you perform assignment on `icons`, you will remove it's reference and fail to override data.
+
+
+
+## Identification & Mystification Hooks
+
+### Hooks.call `forien-unidentified-items:onMystifyItem`
+* `item` – `Item` – an Item Entity instance of [Original Item](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki#original-item)
+* `origData` – `Object` – result of `duplicate(item)`, will be directly applied to `OrigData` flag and will represent Original Item data for purpose of Peek and Identify
+* `mystifiedData` – `Object` – data object directly destined to become Mystified Object data. Properties not defined will be set to default (as in create new Item)
+* `options` – `Object` – options as passed to [`mystify()` method](#mystifyitemuuid-options--replace-false-mystifieddata-undefined).
+
+If you perform changes on above parameters and keep object references, you can decide entire Mystification process. 
+
+
+### Hooks.call `forien-unidentified-items:onIdentifyItem`
+* `item` – `Item` – an Item Entity instance of [Mystified Item](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki#mystified-item)
+* `origData` – `Object` – directly taken from `OrigData` flag and represents Original Item data.
+
+If you perform changes on above parameters and keep object references, you can influence Identification process. The `OrigData` flag is removed by default.
+
+If your Hook returns `false`, the default Identification process will not happen. So you can perform partial identification. For example (in pseudo-code):
+```js
+Hooks.on('forien-unidentified-items:onIdentifyItem', (item, data) => {
+  // perform skill check if identification can happen
+  let testResult = SomeClass.rollIdentification(data);
+
+  // If result was only partial:
+  switch (testResult.result) {
+    case 'partial':
+      // update description with new information
+      item.update({"data.description": testResult.newDescription});
+    case 'failed':
+      return false; //and stop default full identification
+    default:
+      return true;
+  }
+});
+```
