@@ -62,7 +62,25 @@ Opens sheet for [Original Item](#original-item) allowing to "Peek" what the item
 
 ### Identify
 
-Replaces [Mystified Item](#mystified-item with [Original Item](#original-item).
+Replaces [Mystified Item](#mystified-item) with [Original Item](#original-item).
+
+
+## 2. Item Sheet Header Buttons
+
+![](https://i.gyazo.com/b9069300a3a388897f94d2a972df00de.png)
+
+### Mystify
+
+1. If it's `World Item` or `Compendium Item`, it works like "Mystify" Context Menu option
+1. If it's `Owned Item` of an `Actor`, it works like "Replace with Mystified" Context Menu option
+
+### Peek
+
+Works exactly like "Peek" Context Menu option
+
+### Identify
+
+Works exactly like "Identify" Context Menu option
 
 
 # Definitions
