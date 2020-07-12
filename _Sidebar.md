@@ -23,3 +23,7 @@
 ### [Settings](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Settings)  
 * [Default Icons Manager](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Settings#default-icons-manager)
 * [Persisting Properties Manager](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Settings#persisting-properties-manager)
+
+### [Developers](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers)  
+* [API](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers#api)  
+* [Hooks](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers#hooks)  
