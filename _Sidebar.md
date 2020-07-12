@@ -19,3 +19,7 @@
   * [Definitions](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki#definitions)
     * [Mystified Item](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki#mystified-item)
     * [Original Item](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki#original-item)
+
+### [Settings](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Settings)  
+* [Default Icons Manager](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Settings#default-icons-manager)
+* [Persisting Properties Manager](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Settings#persisting-properties-manager)
