@@ -2,7 +2,7 @@ Welcome to the _**Forien's Unidentified Items**_ wiki!
 
 **Author**: Forien  
 **Discord**: Forien#2130  
-**Wiki updated for**: v0.2.0
+**Wiki updated for**: v0.2.2
 
 For compatibility, requirements, supported systems and languages, consult the `README.md` file in [Module's repository](https://github.com/Forien/foundryvtt-forien-unidentified-items)
 
