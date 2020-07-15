@@ -26,6 +26,8 @@
 
 ### [Developers](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers)  
 * [API](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers#api)  
+  * [ForienIdentification](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers#forienidentification)
+  * [Item](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers#item)  
 * [Hooks](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers#hooks)  
   * [General](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers#general-hooks)
   * [Settings Initialization](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki/Developers#setting-initialization-hooks)
