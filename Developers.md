@@ -6,7 +6,7 @@ This page is meant for **System** and **Module** developers that wish to integra
 
 This is the only public class exposed by this module. 
 
-### `mystify(itemUuid, options = {replace: false, mystifiedData: undefined})`
+### async `mystify(itemUuid, options = {replace: false, mystifiedData: undefined})`
 * `itemUuid` – `string` – UUID of Original Item to be mystified
 * `options` – `Object` – object of options
 * `options.replace` – `boolean` – `true` means, Original Item should be replaced with Mystified one
@@ -14,26 +14,58 @@ This is the only public class exposed by this module.
 
 This method handles the Mystification proccess. Fires the `forien-unidentified-items:onMystifyItem` Hook right before mystifying.
 
-### `mystifyReplace(itemUuid)`
+### async `mystifyReplace(itemUuid)`
 * `itemUuid` – `string` – UUID of Original Item to be mystified
 
 Alias for `mystify(itemUuid, {replace: true})`.
 
-### `mystifyAsDialog(itemUuid)`
+### async `mystifyAsDialog(itemUuid)`
 * `itemUuid` – `string` – UUID of Original Item to be mystified
 
 Opens "Mystify As…" Dialog. Callbacks for buttons fire the `mystify()` method with respective settings. 
 
-### `mystifyAdvancedDialog(itemUuid) `
+
+### async `mystifyAdvancedDialog(itemUuid) `
 * `itemUuid` – `string` – UUID of Original Item to be mystified
 
 Opens "Mystify (advanced)…" Dialog. Callbacks for buttons fire the `mystify()` method with respective settings. 
 
-### `identify(item)`
-* `itemUuid` – `Item` – instance of Item class to be identified
+
+### async `identify(item)`
+* `item` – `Item` – instance of Item class to be identified
 
 If item has `OrigData` flag, this method will replace Mystified Item with OrigData.  
 Fires the `forien-unidentified-items:onIdentifyItem` hook. If Hook returns `false`, it will not proceed with full identification. 
+
+
+### `isMystified(item)`
+* `item` – `Item` – instance of Item class
+
+Returns Boolean. `True` if item is mystified (has Original Data), `false` otherwise.
+
+
+### async `isUuidMystified(itemUuid)`
+* `itemUuid` – `string` – UUID of Original Item to be mystified
+
+Returns Boolean. `True` if item is mystified (has Original Data), `false` otherwise.
+
+
+### `getOrigData(item)`
+* `item` – `Item` – instance of Item class
+
+Returns Object of item's Original Data, or undefined if it isn't mystified.
+
+
+## `Item`
+
+This module expands the `prototype` of registered Item entity class.
+
+### `item.isMystified()`
+Returns `true` if item is Mystified (has Original Data), false otherwise
+
+### getter `item.origData`
+Returns Object of item's Original Data, or undefined if it isn't mystified.
+
 
 
 # Hooks
