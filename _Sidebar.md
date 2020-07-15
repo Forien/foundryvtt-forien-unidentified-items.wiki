@@ -1,6 +1,6 @@
 #### Table of Contents
 
-### [Introduction](https://github.com/Forien/foundryvtt-forien-quest-log/wiki)  
+### [Introduction](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki)  
 * [Principles](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki#principles)
   * [Completely System Agnostic](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki#1-completely-system-agnostic)
   * [Extendable](https://github.com/Forien/foundryvtt-forien-unidentified-items/wiki#2-extendable)
