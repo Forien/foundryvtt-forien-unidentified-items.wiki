@@ -1,5 +1,9 @@
 There are multiple settings in Module Configuration you can adjust, but there are two I believe need explaining:
 
+## Allow tiering (nesting)
+
+Checking this option allows to Mystify a Mystified Item, opening possibility for nested/tiered items that can be identified one at a time.
+
 ## Default Icons Manager
 
 Allows you to choose **default** icons that mystified items will get, based on their `item type`.
